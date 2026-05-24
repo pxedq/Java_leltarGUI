@@ -1,4 +1,4 @@
-# LeltarGUI
+# Leltár - GUI
 ```
  A leltar.csv fájl különböző eszközök adatait tartalmazza,
  pontosvesszővel elválasztva, utf-8 kódolással. VIGYÁZAT, az első sor fejléc!
